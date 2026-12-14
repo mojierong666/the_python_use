@@ -1,0 +1,27 @@
+# 系统 / 编辑器垃圾文件
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+
+# 依赖与构建产物
+node_modules/
+dist/
+build/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 本地环境与密钥（不要上传）
+.env
+.env.*
+*.local
+
+# 日志与临时文件
+*.log
+tmp/
+temp/
