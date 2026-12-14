@@ -21,6 +21,9 @@ venv/
 .env.*
 *.local
 
+# 本机上传辅助脚本（含绝对路径，不进仓库）
+push-to-github.ps1
+
 # 日志与临时文件
 *.log
 tmp/
