@@ -28,3 +28,6 @@ push-to-github.ps1
 *.log
 tmp/
 temp/
+# 备份/临时副本
+*.bak
+*.orig
